@@ -33,7 +33,10 @@
 				<div class="tweets-search">
 					<div id="search" class="tweets-search"></div>
 					<link href="/twitter/pagefind/pagefind-ui.css" rel="stylesheet">
-					<script src="/twitter/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#search', showImages: false });"></script>
+					<script src="/twitter/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#search', showImages: false, processResult: function (result) {
+					  result.url = '/twitter/' + result.url;
+                      return result;
+					} });"></script>
 				</div>
 			</template>
 		</is-land>
@@ -377,7 +380,7 @@ Due to the following news, I am going to start calling the election fraud in Bol
 			<div class="lo-c">
 				<h3>Most Retweeted (Last 12 months)</h3>
 				<ol>
-					<li><a href="https://twitter.com/TheTNHoller">TheTNHoller</a> 24 retweets</li><li><a href="https://twitter.com/ErinInTheMorn">ErinInTheMorn</a> 19 retweets</li><li><a href="https://twitter.com/Vivian_E_Jones">Vivian_E_Jones</a> 16 retweets</li><li><a href="https://twitter.com/wsbgnl">wsbgnl</a> 9 retweets</li><li><a href="https://twitter.com/Taniel">Taniel</a> 9 retweets</li><li><a href="https://twitter.com/spencerbeswick">spencerbeswick</a> 8 retweets</li><li><a href="https://twitter.com/RadicalWhispers">RadicalWhispers</a> 8 retweets</li><li><a href="https://twitter.com/zeynep">zeynep</a> 7 retweets</li><li><a href="https://twitter.com/gregggonsalves">gregggonsalves</a> 7 retweets</li><li><a href="https://twitter.com/EpiEllie">EpiEllie</a> 7 retweets</li>
+					<li><a href="https://twitter.com/TheTNHoller">TheTNHoller</a> 24 retweets</li><li><a href="https://twitter.com/ErinInTheMorn">ErinInTheMorn</a> 19 retweets</li><li><a href="https://twitter.com/Vivian_E_Jones">Vivian_E_Jones</a> 16 retweets</li><li><a href="https://twitter.com/Taniel">Taniel</a> 9 retweets</li><li><a href="https://twitter.com/wsbgnl">wsbgnl</a> 8 retweets</li><li><a href="https://twitter.com/spencerbeswick">spencerbeswick</a> 8 retweets</li><li><a href="https://twitter.com/RadicalWhispers">RadicalWhispers</a> 8 retweets</li><li><a href="https://twitter.com/zeynep">zeynep</a> 7 retweets</li><li><a href="https://twitter.com/gregggonsalves">gregggonsalves</a> 7 retweets</li><li><a href="https://twitter.com/EpiEllie">EpiEllie</a> 7 retweets</li>
 				</ol>
 			</div>
 		</div>
@@ -402,7 +405,7 @@ Due to the following news, I am going to start calling the election fraud in Bol
 
 		<h2 id="links">Most Frequent Sites I’ve Linked To</h2>
 		<h3>46.4% of the links I’ve posted are using the <code>https:</code> protocol  (5,526 of 11,910)</h3>
-		<h3>96.1% of the links I’ve posted in the last 12 months are using the <code>https:</code> protocol  (414 of 431)</h3>
+		<h3>95.9% of the links I’ve posted in the last 12 months are using the <code>https:</code> protocol  (399 of 416)</h3>
 
 		<div class="lo" style="--lo-stackpoint: 20em">
 			<div class="lo-c">
