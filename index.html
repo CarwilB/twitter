@@ -3,43 +3,81 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>CarwilBJ’s Twitter Archive</title>
-		<meta name="description" content="A read-only indieweb self-hosted archive of CarwilBJ’s tweets.">
+		<title>CarwilBJ's Twitter Archive</title>
+		<meta name="description" content="A read-only indieweb self-hosted archive of CarwilBJ's tweets.">
 
 		<link rel="profile" href="https://microformats.org/profile/hatom">
 		<link rel="stylesheet" href="/twitter/assets/style.css">
 		<script src="/twitter/assets/script.js" type="module"></script>
 		<script src="/twitter/assets/is-land.js" type="module"></script>
-
-		
 	</head>
 	<body>
-		<header>
-			<h1 class="tweets-title"><a href="/twitter/"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar">CarwilBJ’s Twitter Archive</a></h1>
-			<ul class="tweets-nav">
-				<li><a rel="home" href="https://carwilb.github.io/">← Carwil's Website</a></li>
-			</ul>
+		<aside class="sidebar">
 			
-		</header>
-		<main>
-			
+<div class="sidebar-section">
+<h1 class="tweets-title">
+<a href="/twitter/">
+<img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ's avatar" class="tweet-avatar">
+CarwilBJ's Twitter Archive
+</a>
+</h1>
+</div>
+
+<div class="sidebar-section">
+<is-land on:visible="" on:save-data="false">
+<template data-island="">
+<h2>Search Tweets</h2>
+<div class="tweets-search">
+<div id="search" class="tweets-search"></div>
+<link href="/twitter/pagefind/pagefind-ui.css" rel="stylesheet">
+<script src="/twitter/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#search', showImages: false, processResult: function (result) {
+  result.url = '/twitter/' + result.url;
+                      return result;
+} });"></script>
+</div>
+</template>
+</is-land>
+</div>
+
+<div class="sidebar-section">
+<h2>Navigation</h2>
+<ul class="tweets-nav">
+<li><a rel="home" href="https://carwilb.github.io/">← Carwil's Website</a></li>
+<li><a href="/twitter/recent/">Recent Tweets</a></li>
+<li><a href="/twitter/popular/">Popular Tweets</a></li>
+</ul>
+</div>
+
+<div class="sidebar-section">
+<h2>Statistics</h2>
+<ul style="list-style: none; padding: 0; font-size: 0.9em;">
+<li><strong>38,301</strong> total tweets</li>
+<li><strong>43.5%</strong> retweets</li>
+<li><strong>25.1%</strong> replies</li>
+<li><strong><span class="tag tag-lite tag-retweet">♻️ 15,883</span></strong> earned</li>
+<li><strong><span class="tag tag-lite tag-favorite">❤️ 49,796</span></strong> earned</li>
+</ul>
+</div>
+
+<div class="sidebar-section">
+<h2>Quick Links</h2>
+<ul style="list-style: none; padding: 0; font-size: 0.9em;">
+<li><a href="#retweets">Retweets</a></li>
+<li><a href="#replies">Replies & Mentions</a></li>
+<li><a href="#links">Most Linked Sites</a></li>
+<li><a href="#emoji">Top Emoji</a></li>
+<li><a href="#hashtags">Top Hashtags</a></li>
+<li><a href="#swears">Top Swear Words</a></li>
+</ul>
+</div>
+
+		</aside>
+		<div class="main-content">
+			<main>
+				
 		<h2 class="tweets-primary-count">
 			<span class="tweets-primary-count-num">38,301</span> tweets
 		</h2>
-
-		<is-land on:visible="" on:save-data="false">
-			<template data-island="">
-				<h2>Search Tweets:</h2>
-				<div class="tweets-search">
-					<div id="search" class="tweets-search"></div>
-					<link href="/twitter/pagefind/pagefind-ui.css" rel="stylesheet">
-					<script src="/twitter/pagefind/pagefind-ui.js" onload="new PagefindUI({ element: '#search', showImages: false, processResult: function (result) {
-					  result.url = '/twitter/' + result.url;
-                      return result;
-					} });"></script>
-				</div>
-			</template>
-		</is-land>
 
 		<div>
 			<h2><a href="/twitter/recent/">Recent:</a></h2>
@@ -55,7 +93,7 @@
 				<a href="/twitter/2005311871214309628/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/2005311871214309628" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-12-28T16:16:21.000Z">2025 Dec 28</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -69,7 +107,7 @@ His podcast on Tuesday. <a href="https://x.com/brownblaze/status/196664647674386
 				<a href="/twitter/1966957320019046523/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1966957320019046523" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-09-13T20:09:04.000Z">2025 Sep 13</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -81,7 +119,7 @@ His podcast on Tuesday. <a href="https://x.com/brownblaze/status/196664647674386
 				<a href="/twitter/1949912437266010264/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1949912437266010264" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-07-28T19:18:47.000Z">2025 Jul 28</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -94,7 +132,7 @@ His podcast on Tuesday. <a href="https://x.com/brownblaze/status/196664647674386
 				<a href="/twitter/1934690949818634332/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1934690949818634332" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-06-16T19:14:01.000Z">2025 Jun 16</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -107,7 +145,7 @@ His podcast on Tuesday. <a href="https://x.com/brownblaze/status/196664647674386
 				<a href="/twitter/1934666197393605072/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1934666197393605072" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-06-16T17:35:40.000Z">2025 Jun 16</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood +<strong class="tweet-sentiment">2</strong> 🙂</span>
@@ -122,7 +160,7 @@ His podcast on Tuesday. <a href="https://x.com/brownblaze/status/196664647674386
 				<a href="/twitter/1932328350321955010/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1932328350321955010" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-06-10T06:45:54.000Z">2025 Jun 10</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">-1</strong> 🙁</span>
@@ -137,7 +175,7 @@ Big picture thoughts: <a href="https://woborders.blog/2025/05/17/trump-authorita
 				<a href="/twitter/1923858619512008986/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1923858619512008986" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-05-17T21:50:13.000Z">2025 May 17</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">-5</strong> 🙁</span>
@@ -149,7 +187,7 @@ Big picture thoughts: <a href="https://woborders.blog/2025/05/17/trump-authorita
 				<a href="/twitter/1918329484346028094/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1918329484346028094" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-05-02T15:39:24.000Z">2025 May 2</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -161,7 +199,7 @@ Big picture thoughts: <a href="https://woborders.blog/2025/05/17/trump-authorita
 				<a href="/twitter/1895499607314190555/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1895499607314190555" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-28T15:41:37.000Z">2025 Feb 28</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">-6</strong> 🙁</span>
@@ -175,7 +213,7 @@ Washington Post Reports podcast: "Some Ukrainians described it to me as akin to 
 				<a href="/twitter/1892384856086085749/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1892384856086085749" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-20T01:24:43.000Z">2025 Feb 19</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood +<strong class="tweet-sentiment">3</strong> 🙂</span>
@@ -189,7 +227,7 @@ Washington Post Reports podcast: "Some Ukrainians described it to me as akin to 
 				<a href="/twitter/1892339957496258825/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1892339957496258825" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-19T22:26:18.000Z">2025 Feb 19</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -201,7 +239,7 @@ Washington Post Reports podcast: "Some Ukrainians described it to me as akin to 
 				<a href="/twitter/1891706950083088822/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1891706950083088822" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-18T04:30:57.000Z">2025 Feb 17</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">0</strong></span>
@@ -213,7 +251,7 @@ Washington Post Reports podcast: "Some Ukrainians described it to me as akin to 
 				<a href="/twitter/1890442042125275314/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1890442042125275314" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-14T16:44:40.000Z">2025 Feb 14</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood +<strong class="tweet-sentiment">1</strong> 🙂</span>
@@ -231,7 +269,7 @@ A, in essence: No.
 				<a href="/twitter/1890211044464947434/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1890211044464947434" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-14T01:26:46.000Z">2025 Feb 13</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood <strong class="tweet-sentiment">-1</strong> 🙁</span>
@@ -249,7 +287,7 @@ Here's a global look…
 				<a href="/twitter/1890132100323635255/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1890132100323635255" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				
 				<time class="tag tag-naked tag-lite dt-published" datetime="2025-02-13T20:13:04.000Z">2025 Feb 13</time>
 				<span class="tag tag-naked tag-lite sr-only">Mood +<strong class="tweet-sentiment">2</strong> 🙂</span>
@@ -272,7 +310,7 @@ That, therefore, one should never confuse legality with morality. <a href="https
 				<a href="/twitter/1753171588923494616/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1753171588923494616" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 512<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 1,027<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2024-02-01T21:40:53.000Z">2024 Feb 1</time>
@@ -285,7 +323,7 @@ That, therefore, one should never confuse legality with morality. <a href="https
 				<a href="/twitter/897424000959127553/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/897424000959127553" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 363<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 927<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2017-08-15T11:45:29.000Z">2017 Aug 15</time>
@@ -302,7 +340,7 @@ That, therefore, one should never confuse legality with morality. <a href="https
 				<a href="/twitter/1765475065322263009/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1765475065322263009" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 238<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 962<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2024-03-06T20:30:31.000Z">2024 Mar 6</time>
@@ -321,7 +359,7 @@ Or militarize the streets before an election. <is-land on:visible=""><div class=
 				<a href="/twitter/1318373210161819649/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1318373210161819649" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 235<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 823<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2020-10-20T02:07:22.000Z">2020 Oct 19</time>
@@ -338,7 +376,7 @@ Only in two countries does such a pattern get framed around "Israel defending it
 				<a href="/twitter/1827712051743256819/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1827712051743256819" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 181<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 400<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2024-08-25T14:18:05.000Z">2024 Aug 25</time>
@@ -353,7 +391,7 @@ I voted UNCOMMITTED in Tennessee. <is-land on:visible=""><div class="tweet-media
 				<a href="/twitter/1765019609839603794/" class="tag tag-naked">Permalink</a>
 				<a href="https://twitter.com/CarwilBJ/status/1765019609839603794" class="tag tag-icon u-url" data-pagefind-index-attrs="href"><span class="sr-only">On twitter.com </span><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Ftwitter.com%2F/" alt="Twitter logo" width="27" height="27"></a>
 				
-				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="https://v1.indieweb-avatar.11ty.dev/https%3A%2F%2Fcarwilb.github.io%2F/" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
+				<a href="/twitter/" class="tag tag-naked tag-lite tag-avatar"><img src="/twitter/assets/avatar.jpg" width="52" height="52" alt="CarwilBJ’s avatar" class="tweet-avatar"></a>
 				<span class="tag tag-lite tag-retweet">♻️ 132<span class="sr-only"> Retweets</span></span>
 					<span class="tag tag-lite tag-favorite">❤️ 2,285<span class="sr-only"> Favorites</span></span>
 				<time class="tag tag-naked tag-lite dt-published" datetime="2024-03-05T14:20:42.000Z">2024 Mar 5</time>
@@ -437,9 +475,10 @@ I voted UNCOMMITTED in Tennessee. <is-land on:visible=""><div class="tweet-media
 
 		<template id="rendered-twitter-link"><a href="/twitter/1234567890123456789/">twitter link</a></template>
 
-		</main>
-		<footer>
-			<p>An open source project from <a href="https://github.com/tweetback">tweetback</a>.</p>
-		</footer>
+			</main>
+			<footer>
+				<p>An open source project from <a href="https://github.com/tweetback">tweetback</a>.</p>
+			</footer>
+		</div>
 	</body>
 </html>
